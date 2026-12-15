@@ -74,3 +74,4 @@ Yes. First-note latency on cold project loads drops noticeably for the legato pa
 Vienna Symphonic Library, Bbo Prometheus, and Synchron Player are trademarks of Vienna Symphonic Library GmbH. Windows is a trademark of Microsoft Corporation. This page describes the software as distributed by its vendor; feature availability and licensing terms are set by Vienna Symphonic Library.
 
 <!-- m:317fcf9f7a -->
+
